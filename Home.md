@@ -4,9 +4,7 @@ Some user stories to start with:
 
 1. I want to take a table name from my database and generate basic Sinatra/Rails restful routes.
 
-2. I want quick access(same page) to info on basic UN-RESTful routes (login/logout/authenticate) 
-
-3. I want to be able to copy a Sinatra path to my text editor with one click(like cloning a repository):
+2. I want to be able to copy a route to my text editor with one click(like cloning a repository):
 eg.
 ```
   GET '/recipes/:id' do 
@@ -15,6 +13,13 @@ eg.
 
   end 
 ```
+
+3. I want to copy all of my table's RESTful routes with one click.
+
+4. I want quick access to info on basic routes that are outside RESTful convention 
+Things like ` login ` ` logout ` ` authenticate `.
+
+5. I want to copy generic routes that are outside
 
 4. I'd like to get a small descriptions of the role of each route
 
