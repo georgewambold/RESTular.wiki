@@ -8,8 +8,8 @@ Some user stories to start with:
 -I want to be able to copy a Sinatra path to my text editor:
 
 eg.
-'''
+''''
 GET '/recipes/:id' do 
   #Route info goes here
 end
-'''
+''''
