@@ -16,12 +16,12 @@ eg.
 
 3. I want to copy all of my table's RESTful routes with one click.
 
-4. I want quick access to info on basic routes that are outside RESTful convention 
-Things like ` login ` ` logout ` ` authenticate `.
+4. I want quick access to info on basic routes that are outside RESTful convention.
+Things like ` login ` ` logout ` and ` authenticate `.
 
-5. I want to copy generic routes that are outside
+5. I want to be able to copy generic routes that are outside RESTful convention.
 
-4. I'd like to get a small descriptions of the role of each route
+6. I'd like to see a small descriptions of the role of each route.
 
-5. I'd like to be able to specify a second related table and a relationship (ie. has-many, has-one) and generate nested routes for that table.
+7. I'd like to be able to specify a second related table and a relationship (ie. has-many, has-one) and generate nested routes for that table.
 
